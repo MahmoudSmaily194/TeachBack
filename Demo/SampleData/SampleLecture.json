@@ -1,0 +1,17 @@
+{
+  "title": "Sample Lecture - Photosynthesis (fictional demo material)",
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "Photosynthesis, Part 1: The Light-Dependent Reactions\n\nChlorophyll and other pigments in the thylakoid membranes of the chloroplast absorb light energy, mainly from the red and blue parts of the spectrum. Green light is mostly reflected, which is why leaves look green. The absorbed energy excites electrons in the pigment molecules and starts the electron transport chain.\n\nTo replace the excited electrons, the enzyme complex of photosystem II splits water molecules. This photolysis releases electrons, hydrogen ions (protons) and oxygen gas. The oxygen is a by-product that leaves the leaf through the stomata.\n\nAs electrons move along the transport chain, protons are pumped into the thylakoid space. The protons flow back through ATP synthase, which produces ATP. At the end of the chain, electrons reduce NADP+ to NADPH. Both ATP and NADPH are carried to the stroma to power the next stage."
+    },
+    {
+      "pageNumber": 2,
+      "text": "Photosynthesis, Part 2: The Calvin Cycle\n\nThe Calvin cycle takes place in the stroma and does not need light directly. In carbon fixation, the enzyme rubisco attaches carbon dioxide to a five-carbon sugar called RuBP, producing unstable six-carbon molecules that split into two three-carbon molecules (3-PGA).\n\nIn the reduction phase, ATP and NADPH from the light-dependent reactions convert 3-PGA into G3P, a three-carbon sugar. Some G3P leaves the cycle and is used to build glucose and other carbohydrates.\n\nIn the regeneration phase, the remaining G3P is rearranged, using more ATP, to rebuild RuBP so that the cycle can continue. Three turns of the cycle fix three CO2 molecules and yield one net G3P."
+    },
+    {
+      "pageNumber": 3,
+      "text": "Photosynthesis, Part 3: Factors Affecting the Rate\n\nLight intensity: as light increases, the rate rises at first because more light energy is available, then levels off at a plateau when another factor becomes limiting.\n\nCarbon dioxide concentration: a higher CO2 concentration increases the rate until the enzymes of the Calvin cycle are working at full capacity.\n\nTemperature: because photosynthesis depends on enzymes, the rate increases with temperature up to an optimum, then falls sharply when the enzymes begin to denature."
+    }
+  ]
+}

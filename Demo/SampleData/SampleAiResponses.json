@@ -1,0 +1,95 @@
+{
+  "linaQuestions": [
+    "Thanks! I'm still not sure what actually happens to the light once the pigments take it in. Can you walk me through what that absorbed energy does?",
+    "Okay, that helps. I'm stuck on where the oxygen comes from and what replaces the electrons that got excited. Maybe the notes on page 1 can help you explain it?",
+    "I see. What are the products of this stage that the next stage needs, and how are they made?",
+    "Nice. Is there anything in your notes that you would still add or correct about the light-dependent reactions?"
+  ],
+  "hints": [
+    "Take another look at the first paragraph on page 1 about the pigments. What do you think happens to the electrons once they absorb energy?",
+    "Check the part of page 1 about photosystem II. What has to be replaced once the electrons leave, and what might provide it?",
+    "Reread the last paragraph on page 1. Which two molecules get carried to the stroma, and what do you think each one is used for?"
+  ],
+  "evaluationSteps": [
+    {
+      "evaluations": [
+        {
+          "conceptId": "c0000000-0000-4000-8000-000000000101",
+          "assessment": "Partial",
+          "reason": "The student mentions that pigments absorb light but does not say what the absorbed energy does.",
+          "segmentId": "p1-s2",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "evaluations": [
+        {
+          "conceptId": "c0000000-0000-4000-8000-000000000101",
+          "assessment": "Understood",
+          "reason": "The student explains that absorbed light excites electrons and starts the electron transport chain.",
+          "segmentId": "p1-s2",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "evaluations": [
+        {
+          "conceptId": "c0000000-0000-4000-8000-000000000102",
+          "assessment": "Understood",
+          "reason": "The student correctly links water splitting to replacing electrons and to oxygen release.",
+          "segmentId": "p1-s3",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "evaluations": [
+        {
+          "conceptId": "c0000000-0000-4000-8000-000000000103",
+          "assessment": "Partial",
+          "reason": "ATP production is described, but the role of NADPH is missing.",
+          "segmentId": "p1-s4",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "evaluations": [
+        {
+          "conceptId": "c0000000-0000-4000-8000-000000000103",
+          "assessment": "Understood",
+          "reason": "The student now covers both ATP and NADPH and their use in the next stage.",
+          "segmentId": "p1-s4",
+          "page": 1
+        }
+      ]
+    }
+  ],
+  "finalReview": {
+    "evaluations": [
+      {
+        "conceptId": "c0000000-0000-4000-8000-000000000101",
+        "assessment": "Understood",
+        "reason": "The student explained that absorbed light excites electrons and starts the electron transport chain.",
+        "segmentId": "p1-s2",
+        "page": 1
+      },
+      {
+        "conceptId": "c0000000-0000-4000-8000-000000000102",
+        "assessment": "Understood",
+        "reason": "The student linked water splitting to replacing electrons and releasing oxygen.",
+        "segmentId": "p1-s3",
+        "page": 1
+      },
+      {
+        "conceptId": "c0000000-0000-4000-8000-000000000103",
+        "assessment": "Partial",
+        "reason": "The explanation of how ATP and NADPH are made was only partly complete.",
+        "segmentId": "p1-s4",
+        "page": 1
+      }
+    ]
+  }
+}

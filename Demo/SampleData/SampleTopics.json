@@ -1,0 +1,85 @@
+{
+  "topics": [
+    {
+      "id": "a0000000-0000-4000-8000-000000000001",
+      "title": "The Light-Dependent Reactions",
+      "description": "How chloroplasts convert light energy into chemical energy carriers.",
+      "startPage": 1,
+      "endPage": 1,
+      "keyConcepts": [
+        {
+          "id": "c0000000-0000-4000-8000-000000000101",
+          "title": "Light absorption by chlorophyll",
+          "description": "What the pigments do with light and what that triggers.",
+          "segmentIds": [ "p1-s2" ]
+        },
+        {
+          "id": "c0000000-0000-4000-8000-000000000102",
+          "title": "Water splitting and oxygen release",
+          "description": "Where the replacement electrons come from and what is released.",
+          "segmentIds": [ "p1-s3" ]
+        },
+        {
+          "id": "c0000000-0000-4000-8000-000000000103",
+          "title": "Production of ATP and NADPH",
+          "description": "The energy carriers made at the end of this stage and why they matter.",
+          "segmentIds": [ "p1-s4" ]
+        }
+      ]
+    },
+    {
+      "id": "a0000000-0000-4000-8000-000000000002",
+      "title": "The Calvin Cycle",
+      "description": "How carbon dioxide is turned into sugar in the stroma.",
+      "startPage": 2,
+      "endPage": 2,
+      "keyConcepts": [
+        {
+          "id": "c0000000-0000-4000-8000-000000000201",
+          "title": "Carbon fixation",
+          "description": "How carbon dioxide first enters the cycle.",
+          "segmentIds": [ "p2-s2" ]
+        },
+        {
+          "id": "c0000000-0000-4000-8000-000000000202",
+          "title": "Reduction phase",
+          "description": "How energy carriers are used to make a sugar.",
+          "segmentIds": [ "p2-s3" ]
+        },
+        {
+          "id": "c0000000-0000-4000-8000-000000000203",
+          "title": "Regeneration of RuBP",
+          "description": "How the cycle keeps itself going.",
+          "segmentIds": [ "p2-s4" ]
+        }
+      ]
+    },
+    {
+      "id": "a0000000-0000-4000-8000-000000000003",
+      "title": "Factors Affecting the Rate of Photosynthesis",
+      "description": "Which external conditions speed up or slow down photosynthesis.",
+      "startPage": 3,
+      "endPage": 3,
+      "keyConcepts": [
+        {
+          "id": "c0000000-0000-4000-8000-000000000301",
+          "title": "Light intensity",
+          "description": "How the amount of light changes the rate.",
+          "segmentIds": [ "p3-s2" ]
+        },
+        {
+          "id": "c0000000-0000-4000-8000-000000000302",
+          "title": "Carbon dioxide concentration",
+          "description": "How the amount of CO2 changes the rate.",
+          "segmentIds": [ "p3-s3" ]
+        },
+        {
+          "id": "c0000000-0000-4000-8000-000000000303",
+          "title": "Temperature",
+          "description": "How temperature changes the rate and why.",
+          "segmentIds": [ "p3-s4" ]
+        }
+      ]
+    }
+  ]
+}

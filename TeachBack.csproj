@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<UserSecretsId>b317c6fa-5cdc-4309-ac52-282040bf2e89</UserSecretsId>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.15" />
+		<PackageReference Include="Microsoft.Extensions.Validation" Version="10.0.15" />
+		<PackageReference Include="PdfPig" Version="0.1.16" />
+		<PackageReference Include="Scalar.AspNetCore" Version="3.2.1" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Update="Prompts\**\*.txt" CopyToOutputDirectory="PreserveNewest" />
+		<Content Update="Demo\SampleData\**\*.json" CopyToOutputDirectory="PreserveNewest" />
+	</ItemGroup>
+
+</Project>
